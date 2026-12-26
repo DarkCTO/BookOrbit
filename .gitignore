@@ -1,0 +1,8 @@
+# Local environment (secrets). Copy to .env and fill in.
+.env
+
+# Runtime data (Postgres, app state, uploads, covers)
+data/
+
+# Local book library mounted as /books
+books/
