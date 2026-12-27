@@ -24,7 +24,7 @@ BASE_URL="${BASE_URL:-http://127.0.0.1:3000/api/v1}"
 
 ADMIN_USER="${ADMIN_USER:-admin}"
 ADMIN_NAME="${ADMIN_NAME:-Admin}"
-ADMIN_EMAIL="${ADMIN_EMAIL:-admin@localhost}"
+ADMIN_EMAIL="${ADMIN_EMAIL:-admin@example.com}"
 # Password: use ADMIN_PASSWORD if given, otherwise generate a random one once
 # (so the same value is used by setup and reported at the end).
 if [ -z "${ADMIN_PASSWORD:-}" ]; then
